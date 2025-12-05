@@ -1,7 +1,5 @@
 **🗿 Heimdall** is an open-source WHOIS, DNS, Uptime monitor and status page, fully powered by GitHub Actions and GitHub Pages.
 
-## What
-
 Easily monitor your domains and get alerts when:
 
 * ⏳ Domain (WHOIS) is set to expire within **30 days**
@@ -13,7 +11,7 @@ Easily monitor your domains and get alerts when:
 
 relies entirely on **GitHub Actions** and **GitHub Issues** - no external services required.
 
-## How
+## Usage
 
 1. Click on <a href="https://github.com/new?template_name=heimdall&template_owner=stefanpejcic"><img src="https://img.shields.io/badge/Use%20this%20template-2ea44f?style=for-the-badge" alt="Use this template"></a>
 2. Add your domains to `domains.txt`.
@@ -55,7 +53,7 @@ For live demo view: [http://status.openpanel.com/status/](http://status.openpane
 </table>
 
 
-## Why
+## Why Heimdall?
 
 In the summer of 2025, I got caught up with personal milestones: got married, became a father, bought an apartment - and **ended up missing domain expiration emails**. Several of my domains, including [pcx3.com](https://web.archive.org/web/20250617005754/https://pcx3.com/) and [plugins.club](https://web.archive.org/web/20250418220804/http://plugins.club/), expired, and years of work and projects were lost. 😞 I didn't want this to ever happen again, neither to me nor anyone else.
 
