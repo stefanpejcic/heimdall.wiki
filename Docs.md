@@ -1,8 +1,6 @@
 **🗿 Heimdall** is an open-source WHOIS, DNS, Uptime monitor and status page, fully powered by GitHub Actions and GitHub Pages.
 
-
-
-## Why Heimdall?
+## Why
 
 In the summer of 2025, I got caught up with personal milestones: got married, became a father, bought an apartment - and **ended up missing domain expiration emails**. Several of my domains, including [pcx3.com](https://web.archive.org/web/20250617005754/https://pcx3.com/) and [plugins.club](https://web.archive.org/web/20250418220804/http://plugins.club/), expired, and years of work and projects were lost. 😞 I didn't want this to ever happen again, neither to me nor anyone else.
 
@@ -16,7 +14,7 @@ It notifies you whenever there are changes to your domain's WHOIS info, SSL cert
 
 Feel free to use it, experiment, break it, fork it - whatever you like!
 
-## What it does
+## What
 
 Easily monitor your domains and get alerts when:
 
@@ -29,24 +27,7 @@ Easily monitor your domains and get alerts when:
 
 relies entirely on **GitHub Actions** and **GitHub Issues** - no external services required.
 
-
-## Demo
-
-For live demo view: [http://status.openpanel.com/status/](http://status.openpanel.com/status/)
-
-<table border="0">
- <tr>
-    <td><b style="font-size:30px">All monitors</b></td>
-    <td><b style="font-size:30px">Single page</b></td>
- </tr>
- <tr>
-    <td><a href="http://status.openpanel.com/status/"><img src="https://github.com/user-attachments/assets/b0b98526-d5b4-4a9d-9f94-526e93147707" width="400" /></a></td>
-    <td><a href="http://status.openpanel.com/status/domain.html?domain=openpanel.com"><img src="https://github.com/user-attachments/assets/9ca1d2bb-5c3a-47ef-aabb-666a375ccae5" width="400" /></a></td>
- </tr>
-</table>
-
-
-## 🚀 Usage
+## How
 
 1. Click on <a href="https://github.com/new?template_name=heimdall&template_owner=stefanpejcic"><img src="https://img.shields.io/badge/Use%20this%20template-2ea44f?style=for-the-badge" alt="Use this template"></a>
 2. Add your domains to `domains.txt`.
@@ -72,6 +53,21 @@ The workflow will:
  </tr>
 </table>
   
+## Demo
+
+For live demo view: [http://status.openpanel.com/status/](http://status.openpanel.com/status/)
+
+<table border="0">
+ <tr>
+    <td><b style="font-size:30px">All monitors</b></td>
+    <td><b style="font-size:30px">Single page</b></td>
+ </tr>
+ <tr>
+    <td><a href="http://status.openpanel.com/status/"><img src="https://github.com/user-attachments/assets/b0b98526-d5b4-4a9d-9f94-526e93147707" width="400" /></a></td>
+    <td><a href="http://status.openpanel.com/status/domain.html?domain=openpanel.com"><img src="https://github.com/user-attachments/assets/9ca1d2bb-5c3a-47ef-aabb-666a375ccae5" width="400" /></a></td>
+ </tr>
+</table>
+
 
 ## TODO
 - ~detect nameserver changes and open issues~
