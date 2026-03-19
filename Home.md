@@ -68,6 +68,7 @@ It notifies you whenever there are changes to your domain's WHOIS info, SSL cert
 Feel free to use it, experiment, break it, fork it - whatever you like!
 
 ## TODO
+- ~rotate data by creating avg for dates older than 7d~
 - ~detect nameserver changes and open issues~
 - ~add ignore option for ip changes when cloudflare proxy is used~
 - ~add ignore option for ip changes when vercel is used~
